@@ -9,7 +9,7 @@ secrets, no git history access.
 
 import os
 
-JOKE = "My AI keeps finishing my sentences so confidently that yesterday it apologized to my wife for something I hadn't even done yet."
+JOKE = "My AI keeps finishing my sentences so smugly that yesterday it apologized to my wife for something I hadn't even done yet."
 
 
 def main():
